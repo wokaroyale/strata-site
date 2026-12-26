@@ -46,3 +46,12 @@ details[open] .expand:before{content:"−"}
 a:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid #aa8050;outline-offset:4px}
 @media(max-width:900px){.nav nav{gap:16px}.proposal-cards{grid-template-columns:1fr}.proposal-contact{flex-wrap:wrap}}
 @media(max-width:760px){.proposal-intro{padding:65px 0}.proposal-inner{width:86vw}.proposal-introduction,.proposal-heading{grid-template-columns:1fr;gap:12px}.proposal-introduction{margin-top:35px}.proposal-body{padding:55px 0}.proposal-body .sector-tags,.proposal-lead,.proposal-accordions,.proposal-cards,.proposal-why{margin-left:0}.proposal-heading{margin-top:44px}.proposal-why{grid-template-columns:1fr}.proposal-contact{padding:24px}.proposal-accordions summary{font-size:18px}}
+
+/* Strata monogram */
+.brand img{display:block;width:48px;height:44px;object-fit:contain;flex-shrink:0}
+.brand{gap:13px}
+.footer-brand img{width:54px;height:50px}
+@media(max-width:480px){.brand img{width:40px;height:37px}.brand{gap:9px}.nav-cta span{margin-left:6px}}
+/* Gold monogram retains its original proportions at every size. */
+.brand img{width:48px;height:44px;object-fit:contain}
+@media(max-width:480px){.brand img{width:40px;height:37px}}
