@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wokaroyale.github.io/strata-site/sitemap.xml
